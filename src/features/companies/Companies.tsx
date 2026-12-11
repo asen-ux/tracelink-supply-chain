@@ -54,7 +54,6 @@ export function CompaniesPage({ selectedId }: { selectedId?: string }) {
   return (
     <>
       <PageHeading
-        eyebrow={t("SUPPLY COMPANIES")}
         title={t("供应商管理")}
         description={t("统一维护供应链企业信息，让每一层合作都有据可查。")}
       >

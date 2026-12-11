@@ -28,7 +28,6 @@ export function Dashboard({ onCreate }: { onCreate: () => void }) {
   return (
     <>
       <PageHeading
-        eyebrow={t("WORKSPACE OVERVIEW")}
         title={t("工作台")}
         description={t("让每一条供应链，都清晰可溯。")}
       >

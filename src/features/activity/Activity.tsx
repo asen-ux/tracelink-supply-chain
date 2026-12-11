@@ -71,7 +71,6 @@ export function ActivityPage() {
   return (
     <>
       <PageHeading
-        eyebrow={t("ACTIVITY")}
         title={t("协作动态")}
         description={t("追踪每一次关键变化，让协作有迹可循。")}
       />

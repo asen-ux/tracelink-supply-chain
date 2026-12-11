@@ -96,7 +96,6 @@ export function NetworkPage() {
   return (
     <>
       <PageHeading
-        eyebrow={t("SUPPLY CHAIN MAP")}
         title={t("供应链地图")}
         description={t("串联每一层供应关系，从成品逐级追溯到原材料。")}
       >

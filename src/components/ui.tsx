@@ -20,12 +20,10 @@ export function Status({ status }: { status: StoryStatus | CaseStatus }) {
   );
 }
 export function PageHeading({
-  eyebrow,
   title,
   description,
   children,
 }: {
-  eyebrow: string;
   title: string;
   description: string;
   children?: ReactNode;
@@ -33,7 +31,6 @@ export function PageHeading({
   return (
     <div className="page-heading">
       <div>
-        <div className="eyebrow">{t(eyebrow)}</div>
         <h1>{t(title)}</h1>
         <p>{t(description)}</p>
       </div>

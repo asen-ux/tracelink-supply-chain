@@ -12,7 +12,6 @@ export function SettingsPage() {
   return (
     <>
       <PageHeading
-        eyebrow={t("SYSTEM & INTEGRATIONS")}
         title={t("系统与集成")}
         description={t("从可运行的业务框架，逐步扩展为完整的溯源系统。")}
       />

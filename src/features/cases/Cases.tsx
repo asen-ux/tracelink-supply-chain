@@ -171,7 +171,6 @@ export function CasesPage({ onCreate }: { onCreate: () => void }) {
   return (
     <>
       <PageHeading
-        eyebrow={t("TRACEABILITY CASES")}
         title={t("溯源 Case")}
         description={t("深入每个供应链节点，串联批次、资料与核验过程。")}
       >
@@ -312,9 +311,8 @@ export function CaseDetail({ id }: { id: string }) {
         {t("返回溯源 Case ")}
       </a>
       <PageHeading
-        eyebrow={t(id)}
         title={t(company?.name || "溯源 Case")}
-        description={t(`${item.material}　/　${item.batch}`)}
+        description={t(`${id}　/　${item.material}　/　${item.batch}`)}
       >
         <Status status={item.status} />
         {t(

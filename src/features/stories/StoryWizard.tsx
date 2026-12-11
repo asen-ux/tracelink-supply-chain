@@ -239,11 +239,15 @@ export function StoryWizard({
         {t("Back to Stories")}
       </a>
       <PageHeading
-        eyebrow={initial ? initial.storyNo || "DRAFT" : "NEW STORY"}
         title={t(initial ? "Edit Story" : "Create Story")}
-        description={t(
-          "Define the shipment, select raw materials and build the supply chain.",
-        )}
+        description={[
+          initial?.storyNo,
+          t(
+            "Define the shipment, select raw materials and build the supply chain.",
+          ),
+        ]
+          .filter(Boolean)
+          .join(" · ")}
       >
         <Status status={form.status} />
       </PageHeading>

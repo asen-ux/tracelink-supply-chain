@@ -48,7 +48,6 @@ export function StoriesPage({ onCreate }: { onCreate: () => void }) {
   return (
     <>
       <PageHeading
-        eyebrow={t("TRACEABILITY STORIES")}
         title={t("Stories")}
         description={t("从项目出发，管理每一次端到端的供应链追溯。")}
       >
@@ -264,13 +263,15 @@ export function StoryDetail({
         {t("Back to Stories")}
       </a>
       <PageHeading
-        eyebrow={
-          story.storyNo || (story.id.startsWith("TS") ? story.id : "DRAFT")
-        }
         title={t(story.project || "Untitled Story")}
         description={
-          [story.po, story.shipment].filter(Boolean).join(" / ") ||
-          t("Project information not entered yet")
+          [
+            story.storyNo || (story.id.startsWith("TS") ? story.id : ""),
+            story.po,
+            story.shipment,
+          ]
+            .filter(Boolean)
+            .join(" / ") || t("Project information not entered yet")
         }
       >
         <Status status={story.status} />
