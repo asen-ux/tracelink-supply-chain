@@ -4,6 +4,7 @@ import {
   ArrowRight,
   FileText,
   GitBranch,
+  Building2,
   CheckCheck,
   Clock3,
   Plus,
@@ -44,6 +45,41 @@ export function Dashboard({ onCreate }: { onCreate: () => void }) {
           {t("新建 Story ")}
         </button>
       </PageHeading>
+      <div className="welcome-banner">
+        <div className="welcome-content">
+          <h2>
+            {t("从源头到交付， ")}
+            <br />
+            {t("看见完整的故事。 ")}
+          </h2>
+          <a href="#/network">
+            {t("探索供应链地图 ")}
+            <ArrowUpRight size={16} />
+          </a>
+        </div>
+        <div className="banner-art" aria-hidden="true">
+          <div className="art-orbit orbit-one" />
+          <div className="art-orbit orbit-two" />
+          <div className="art-line line-one" />
+          <div className="art-line line-two" />
+          <div className="art-line line-three" />
+          <div className="art-node node-one">
+            <Building2 />
+            <span>{t("原材料")}</span>
+          </div>
+          <div className="art-node node-two">
+            <GitBranch />
+            <span>{t("加工制造")}</span>
+          </div>
+          <div className="art-node node-three">
+            <CheckCheck />
+            <span>{t("可信交付")}</span>
+          </div>
+          <div className="art-center">
+            <Network size={35} />
+          </div>
+        </div>
+      </div>
       <div className="metrics">
         <Metric
           label={t("全部溯源报告")}
