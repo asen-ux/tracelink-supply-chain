@@ -2,6 +2,15 @@
 
 根据 Chrome 中的飞书文档《溯源系统详细设计1203》搭建的可运行系统框架。当前版本为本地演示管理端，**不是已接入企业数据的生产系统**。
 
+## 在线访问与部署
+
+- 网站：[TraceLink](https://asen-ux.github.io/tracelink-supply-chain/)，无需登录即可访问。
+- 公开源码：[asen-ux/tracelink-supply-chain](https://github.com/asen-ux/tracelink-supply-chain)。
+
+网站通过 GitHub Pages 发布。推送到 `main` 后，`.github/workflows/pages.yml` 会安装依赖、运行测试、构建并发布；也可在 GitHub Actions 中手动运行。仓库的 Settings → Pages → Source 使用 GitHub Actions。
+
+Pages 构建设置 `BASE_PATH=/tracelink-supply-chain/`，确保子目录内的静态资源正确加载。页面使用 hash 路由，详情页链接可直接打开和刷新。本地开发默认仍使用 `/`。网站中的演示数据只保存在访问者自己的浏览器中。
+
 ## 运行
 
 需要 Node.js 24+。
