@@ -70,10 +70,7 @@ export function ActivityPage() {
   );
   return (
     <>
-      <PageHeading
-        title={t("协作动态")}
-        description={t("追踪每一次关键变化，让协作有迹可循。")}
-      />
+      <PageHeading title={t("协作动态")} />
       <div className="panel">
         <div className="toolbar">
           <SearchBox

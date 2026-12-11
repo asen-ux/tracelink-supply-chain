@@ -170,10 +170,7 @@ export function CasesPage({ onCreate }: { onCreate: () => void }) {
   );
   return (
     <>
-      <PageHeading
-        title={t("溯源 Case")}
-        description={t("深入每个供应链节点，串联批次、资料与核验过程。")}
-      >
+      <PageHeading title={t("溯源 Case")}>
         <button className="button primary" onClick={onCreate}>
           <Plus size={16} />
           {t("创建 Case ")}

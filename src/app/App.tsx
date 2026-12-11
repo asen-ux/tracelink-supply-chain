@@ -14,7 +14,6 @@ import {
   PanelLeftOpen,
   ArrowUpRight,
   HelpCircle,
-  Leaf,
   ShieldCheck,
 } from "lucide-react";
 import { useStore } from "./store";
@@ -175,15 +174,6 @@ export function App() {
           ))}
         </nav>
         <div className="nav-bottom">
-          <div className="sidebar-note">
-            <Leaf size={20} />
-            <strong>{t("透明 · 可信 · 可追溯")}</strong>
-            <p>{t("连接每一环，让源头可见。")}</p>
-            <a href="#/network">
-              {t("探索供应链 ")}
-              <ArrowUpRight size={14} />
-            </a>
-          </div>
           <a
             href="#/settings"
             className={`settings-link ${page === "settings" ? "active" : ""}`}
@@ -264,7 +254,7 @@ export function App() {
         <main>
           {t(content)}
           <footer className="page-footer">
-            <span>{t("TraceLink · 让供应链更透明")}</span>
+            <span>TraceLink</span>
             <span>
               {t("本地演示数据 ")}
               <span>{t("·")}</span>

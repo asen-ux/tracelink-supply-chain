@@ -25,14 +25,14 @@ export function PageHeading({
   children,
 }: {
   title: string;
-  description: string;
+  description?: string;
   children?: ReactNode;
 }) {
   return (
     <div className="page-heading">
       <div>
         <h1>{t(title)}</h1>
-        <p>{t(description)}</p>
+        {description && <p>{t(description)}</p>}
       </div>
       <div className="heading-actions">{t(children)}</div>
     </div>
@@ -236,7 +236,7 @@ export function Metric({
 }: {
   label: string;
   value: number;
-  caption: string;
+  caption?: string;
   icon: ReactNode;
   accent?: boolean;
 }) {
@@ -250,10 +250,14 @@ export function Metric({
         {t(value)}
         <span>{t("项")}</span>
       </div>
-      <div className="metric-caption">
-        {t(accent ? <ArrowUpRight size={13} /> : <span className="tiny-dot" />)}
-        {t(caption)}
-      </div>
+      {caption && (
+        <div className="metric-caption">
+          {t(
+            accent ? <ArrowUpRight size={13} /> : <span className="tiny-dot" />,
+          )}
+          {t(caption)}
+        </div>
+      )}
     </div>
   );
 }

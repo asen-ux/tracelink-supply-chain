@@ -95,10 +95,7 @@ export function NetworkPage() {
   const story = db.stories.find((s) => s.id === selected);
   return (
     <>
-      <PageHeading
-        title={t("供应链地图")}
-        description={t("串联每一层供应关系，从成品逐级追溯到原材料。")}
-      >
+      <PageHeading title={t("供应链地图")}>
         <button
           className="button"
           disabled={!story}
@@ -143,7 +140,6 @@ export function NetworkPage() {
             <>
               <div className="map-intro">
                 <div>
-                  <span className="eyebrow">{t("TRACE THE ORIGIN")}</span>
                   <h2>{t(story.project)}</h2>
                   <p>
                     {t(story.po)} <span>{t(" / ")}</span> {t(story.shipment)}

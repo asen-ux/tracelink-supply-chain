@@ -11,10 +11,7 @@ import { PageHeading } from "../../components/ui";
 export function SettingsPage() {
   return (
     <>
-      <PageHeading
-        title={t("系统与集成")}
-        description={t("从可运行的业务框架，逐步扩展为完整的溯源系统。")}
-      />
+      <PageHeading title={t("系统与集成")} />
       <div className="system-banner">
         <ShieldCheck size={28} />
         <div>
@@ -75,10 +72,10 @@ export function SettingsPage() {
           },
         ].map((item) => (
           <div className="panel integration-card" key={item.title}>
-            <span className="integration-icon">
-              <item.icon size={24} />
-            </span>
             <div className="integration-title">
+              <span className="integration-icon">
+                <item.icon size={20} />
+              </span>
               <h3>{t(item.title)}</h3>
               <span className="tag">{t(item.status)}</span>
             </div>

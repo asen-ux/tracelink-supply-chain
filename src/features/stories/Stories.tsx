@@ -7,7 +7,6 @@ import {
   ArrowLeft,
   ChevronLeft,
   ChevronRight,
-  FileText,
   GitBranch,
   CheckCircle2,
   LockKeyhole,
@@ -47,10 +46,7 @@ export function StoriesPage({ onCreate }: { onCreate: () => void }) {
   const current = Math.min(page, pages);
   return (
     <>
-      <PageHeading
-        title={t("Stories")}
-        description={t("从项目出发，管理每一次端到端的供应链追溯。")}
-      >
+      <PageHeading title={t("Stories")}>
         <button
           className="button"
           onClick={() =>
@@ -377,17 +373,6 @@ export function StoryDetail({
         </div>
         {tab === "overview" && (
           <div className="padded">
-            <div className="detail-summary">
-              <span className="detail-icon">
-                <FileText size={27} />
-              </span>
-              <div>
-                <h3>{t("Project Info")}</h3>
-                <p className="muted">
-                  {t("Shipment and project information for this Story.")}
-                </p>
-              </div>
-            </div>
             <dl className="detail-grid">
               {[
                 ["Project Name", story.project],
@@ -475,12 +460,6 @@ export function StoryDetail({
         )}
         {tab === "exhibits" && (
           <div className="padded">
-            <div className="section-heading">
-              <div>
-                <h3>{t("Internal Exhibits")}</h3>
-                <p>{t("Supporting documents for the traceability review.")}</p>
-              </div>
-            </div>
             <FilePanel
               story={story}
               exhibits
